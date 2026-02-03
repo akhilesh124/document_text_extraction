@@ -1,0 +1,32 @@
+{
+  "name": "document_text_extraction",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akhilesh124/document_text_extraction.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/akhilesh124/document_text_extraction/issues"
+  },
+  "homepage": "https://github.com/akhilesh124/document_text_extraction#readme",
+  "dependencies": {
+    "@azure/ai-form-recognizer": "^5.1.0",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "openai": "^6.17.0",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
